@@ -39,6 +39,8 @@ Proper configuration and management of CI/CD integrations are crucial to maintai
 
 * [Security Recommendations for AWS Access in GitHub Actions](https://github.com/aws-actions/configure-aws-credentials#security-recommendations)
 
+* [Cloud Security Automation: Prowler, Checkov and AWS Config](https://en.hackita.it/articoli/cloud-security-automation/) — practical guidance on assessing cloud configurations and detecting security misconfigurations.
+
 
 
 ## Data Points
