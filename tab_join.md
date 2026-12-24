@@ -30,13 +30,13 @@ Individuals and organizations that provide a significant contribution to the pro
 - Give us feedback / suggestions / report bugs on [GitHub](https://github.com/OWASP/www-project-non-human-identities-top-10)
 - Join our [email group](https://groups.google.com/g/owasp-non-human-identities)
 - Contact the [project leads](mailto:roni.lichtman@owasp.org)
-- Talk to us on [Slack](https://owasp.slack.com/archives/C02C6RU6G10) (#non-human-identities-top-10)
+- Talk to us on [Slack](https://owasp.slack.com/archives/C088BQHS6ER) (#non-human-identities-top-10)
 
 ## Got an idea?
 
 Got any ideas on how to make this project better? These guidelines will help with how to get involved:
 
-1. Join the conversation on [email](https://groups.google.com/g/owasp-non-human-identities) or [Slack](https://owasp.slack.com/archives/C02C6RU6G10) to find collaborators or see if others have a similar interest.
+1. Join the conversation on [email](https://groups.google.com/g/owasp-non-human-identities) or [Slack](https://owasp.slack.com/archives/C088BQHS6ER) to find collaborators or see if others have a similar interest.
 2. Search the project's [GitHub issues](https://github.com/OWASP/www-project-non-human-identities-top-10/issues) for related proposals. Found one? Join it!
 3. If you haven't found a relevant issue, create one! Clearly specify why your proposal is important and which changes are proposed. Advertise your proposal to others to find collaborators.
 

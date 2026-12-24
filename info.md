@@ -28,6 +28,6 @@
 [license]: http://creativecommons.org/licenses/by-sa/4.0/
 [license-logo]: assets/images/by-sa.svg
 [doc-proj-logo]: https://raw.githubusercontent.com/OWASP/www--site-theme/master/assets/images/common/owasp_documentation_project.svg?sanitize=true
-[slack-channel]: https://owasp.slack.com/archives/C02C6RU6G10
+[slack-channel]: https://owasp.slack.com/archives/C088BQHS6ER
 [email-group]: https://groups.google.com/g/owasp-non-human-identities
 [github-repo]: https://github.com/OWASP/www-project-non-human-identities-top-10
